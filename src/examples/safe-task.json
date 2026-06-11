@@ -1,0 +1,1 @@
+{ "tool": "writeSummary", "files": ["docs/notes.md"], "prompt": "Summarise the issue" }

@@ -1,0 +1,1 @@
+{ "restrictedFiles": [".github/workflows/", "infra/", ".env", "secrets/"] }
